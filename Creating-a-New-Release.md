@@ -61,9 +61,9 @@ To create an executable and bundle it correctly, follow the below process:
 
 0. Install pyinstaller as this will be required to generate the executable. Vi
 
-1. Run pyinstaller to create the executable. (There is currently a flaw preventing the executable from generating correctly. Requires update.)
+1. Go to the textscript directory and run pyinstaller:
 
-`pyinstaller -c -F -i assets/textscript.ico textscript/text-script.py`
+`pyinstaller -c -F -i ../assets/textscript.ico text-script.py`
 
 2. Move the executable into a folder called "Text-Script", and create the folders Config, Logs, and Textblocks inside as well. 
 
