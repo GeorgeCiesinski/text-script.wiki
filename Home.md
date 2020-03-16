@@ -1,1 +1,0 @@
-Welcome to the text-script wiki! Please see the different sections of this wiki for more information. This wiki is intended for developers who want to contribute to text-script. Information for users is located in the README.md file. If you would like more information or have any other questions, please feel free to open an issue and I will do my best to address this. 
